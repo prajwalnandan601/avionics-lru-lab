@@ -1,0 +1,23 @@
+# Ada / Alire
+obj/
+bin/
+lib/
+alire/
+config/
+*.ali
+*.o
+*.a
+# C / embedded
+build/
+*.elf
+*.bin
+*.hex
+*.map
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+# Editors / OS
+.vscode/*.log
+.DS_Store
+Thumbs.db
