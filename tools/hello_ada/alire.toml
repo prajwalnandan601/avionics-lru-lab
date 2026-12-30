@@ -1,0 +1,12 @@
+name = "hello_ada"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Prajwal"]
+maintainers = ["Prajwal <prajwalnandan601@users.noreply.github.com>"]
+maintainers-logins = ["prajwalnandan601"]
+licenses = "MIT"
+website = ""
+tags = []
+
+executables = ["hello_ada"]
